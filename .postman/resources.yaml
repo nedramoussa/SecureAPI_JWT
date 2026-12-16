@@ -1,0 +1,7 @@
+# Use this workspace to collaborate
+workspace:
+  id: a5184b74-5c5f-4838-8fd6-57006e64cb2c
+
+localResources:
+  specs:
+    - ../obj/Debug/net10.0/EndpointInfo/SecureAPI_JWT.json
